@@ -45,7 +45,7 @@
         "github/*",
         "docker/*",
         "redhat-actions/*",
-        "astral-sh/*"
+        "astral-sh/*",
         "xlionjuan/*"
       ],
       "matchUpdateTypes": [

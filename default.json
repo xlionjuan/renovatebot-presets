@@ -46,6 +46,7 @@
         "docker/*",
         "redhat-actions/*",
         "astral-sh/*",
+        "sigstore/cosign-installer",
         "xlionjuan/*"
       ],
       "matchUpdateTypes": [

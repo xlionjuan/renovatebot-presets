@@ -59,6 +59,22 @@
       "automerge": true
     },
     {
+      "description": "Some pypi packages allow auto merge",
+      "matchManagers": ["pep621"],
+      "matchDatasources": ["pypi"],
+      "matchPackageNames": ["certifi", "ruff", "ty", "uv-build", "pyyaml", "pytest"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
+      "description": "Auto merge uv",
+      "matchManagers": ["github-actions"],
+      "matchDatasources": ["github-releases"],
+      "matchPackageNames": ["astral-sh/uv"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
       "description": "Group the uv runtime selected by astral-sh/setup-uv with other uv release artifacts.",
       "matchManagers": [
         "github-actions"

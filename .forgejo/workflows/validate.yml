@@ -23,7 +23,7 @@ jobs:
     name: renovate-config-validator
     runs-on: ha
     container:
-      image: ghcr.io/renovatebot/renovate:45.6.0@sha256:7ade80da764bf37c73da80bed54df334f90b071356e66a374dcf482a1d8dbfdc
+      image: ghcr.io/renovatebot/renovate:45.11.2@sha256:29a7d71b6a5c5263919aa6e8bee740bbdfde7bb58d1dd16f9d1098edbc12628e
       options: --tmpfs /tmp:exec
     steps:
       - name: Checkout
